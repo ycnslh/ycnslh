@@ -1,10 +1,10 @@
 # Yacine — `ycnslh`
 
-Self-hoster & infra ops. Je fais tourner mes propres services — LLM, serveurs MCP, automatisation — sur une infra que je maîtrise de bout en bout.
+Self-hoster & infra ops. I run my own services — LLMs, MCP servers, automation — on infrastructure I control end to end.
 
-- 🏠 Homelab self-hosted : LibreChat, serveurs MCP, conteneurs Docker derrière Traefik
-- 🛠️ Infrastructure as code avec Komodo & Ansible
-- 🐍 Surtout Python ; un peu d'Astro pour le web
+- 🏠 Self-hosted homelab: LibreChat, MCP servers, Docker containers behind Traefik
+- 🛠️ Infrastructure as code with Komodo & Ansible
+- 🐍 Mostly Python; a bit of Astro for the web
 - 📍 France
 
 ## Stack
@@ -16,13 +16,13 @@ Self-hoster & infra ops. Je fais tourner mes propres services — LLM, serveurs 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white)
 
-## Projets
+## Projects
 
-- **[office-mcp](https://github.com/ycnslh/office-mcp)** — Serveur MCP (streamable-http) pour créer et éditer des documents Word, Excel et PowerPoint, en local ou sur OneDrive.
-- **[claude-code-mlx-proxy](https://github.com/ycnslh/claude-code-mlx-proxy)** — Faire tourner Claude Code avec des modèles MLX locaux.
-- **[spark](https://github.com/ycnslh/spark)** — Conteneur Wake-on-LAN intégrable aux raccourcis iPhone.
-- **[website](https://github.com/ycnslh/website)** — Site personnel, fait avec Astro.
+- **[office-mcp](https://github.com/ycnslh/office-mcp)** — MCP server (streamable-http) to create and edit Word, Excel and PowerPoint documents, on local storage or OneDrive.
+- **[claude-code-mlx-proxy](https://github.com/ycnslh/claude-code-mlx-proxy)** — Run Claude Code with local MLX-powered models.
+- **[spark](https://github.com/ycnslh/spark)** — Wake-on-LAN Docker container you can wire into iPhone shortcuts.
+- **[website](https://github.com/ycnslh/website)** — Personal website, built with Astro.
 
-## Me contacter
+## Get in touch
 
 - 🌐 [reho.dev](https://reho.dev)
